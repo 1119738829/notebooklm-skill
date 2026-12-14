@@ -66,7 +66,7 @@ D:\ai\apps\Python314\python.exe scripts/merge_pdf.py --root 11_全模块_v2 --ou
   - The outline is written once at the end with **unique, strictly monotonic** pages (`toc_unique_pages=true`, `non_monotonic_toc=[]`): level-1 entries use deduplicated numbered short source names (`01 解剖学1`, `02 解剖学2`…); level-2 entries are exactly the HTML left-directory module labels (`02 知识点`, `03 思维导图`, `04 测试+闪卡`, optional `信息图`, `演示文稿`, optional `深度调研` last), dropping any collision on the same page. Report chapter headings are not bookmarks; they live in the `02 知识点` page.
   - Set `/PageMode /UseNone`; leave `/PageLayout` and `/OpenAction` unset (same as the reference `NotebookLM_34份报告合并.pdf`). Never force `SinglePage`/`Fit`. Run `icacls <pdf> /reset` after `os.replace()`.
   - Release gate: `audit_deliverables.py` must report `uniform_page_width=true`, `page_widths=[595.3]`, `a4_page_count + slide_page_count == pages`, `unexpected_page_sizes=[]`, `empty_info_pages=[]`, `blank_slide_pages=[]`, `forbidden_toc_labels=[]`, `toc_unique_pages=true`, `slide_aspect_16_9=true`, `thai_char_hits=0`, `double_dash_ranges=0`, `double_subscript_minus=0`, `unsafe_glyphs=0`, and `nav_parity.identical=true`.
-  - Approved visual baseline: `C:\Users\aaa\Desktop\codex\NotebookLM交互式笔记\12_全模块_v3_拉满\NotebookLM_解剖学1_笔记.pdf` (A4 + equal-width full-bleed slides) and `NotebookLM_34份报告合并.pdf`. WPS check with bookmarks visible: no horizontal scrollbar and no body text covered.
+  - Approved visual baseline: `E:\NotebookLM交互式笔记\12_全模块_v3_拉满\NotebookLM_解剖学1_笔记.pdf` (A4 + equal-width full-bleed slides) and `NotebookLM_34份报告合并.pdf`. WPS check with bookmarks visible: no horizontal scrollbar and no body text covered.
 
 ## 4. Stage 5: Official Slide PDF, Official Slide PPTX & Anki `.apkg`
 
