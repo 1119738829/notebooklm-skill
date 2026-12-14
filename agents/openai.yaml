@@ -1,0 +1,5 @@
+interface:
+  display_name: "NotebookLM"
+  short_description: "NotebookLM CLI, MCP & 6-module learning-note pipeline"
+  brand_color: "#4259FF"
+  default_prompt: "用 NotebookLM 六模块流程整理这份资料并生成交互式笔记、PDF、PPTX 与 Anki 牌组"

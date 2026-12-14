@@ -1,0 +1,52 @@
+{
+  "version": "2026-11-29",
+  "description": "NotebookLM Studio 六模块最高档设置。batch_modules.py 每次生成都会显式注入这些参数，重新登录、切换账号或新建会话都不需要在网页里重设。",
+  "language": "zh_Hans",
+  "source_scope": "per_source",
+  "report": {
+    "format": "custom",
+    "language": "zh_Hans",
+    "prompt_mode": "zero_omission_kp_index"
+  },
+  "slides": {
+    "format": "detailed_deck",
+    "length": "default",
+    "language": "zh_Hans"
+  },
+  "mindmap": {
+    "kind": "interactive",
+    "language": "zh_Hans"
+  },
+  "flashcards": {
+    "quantity": "more",
+    "difficulty": "hard",
+    "include_images": true,
+    "include_images_enforced_via": "instructions",
+    "language": "zh_Hans"
+  },
+  "quiz": {
+    "quantity": "more",
+    "difficulty": "hard",
+    "include_images": true,
+    "include_images_enforced_via": "instructions",
+    "question_types": [
+      "single_choice",
+      "multiple_choice",
+      "fill_blank",
+      "short_answer"
+    ],
+    "question_types_enforced_via": "instructions",
+    "language": "zh_Hans"
+  },
+  "infographic": {
+    "detail": "detailed",
+    "orientation": "landscape",
+    "style": "scientific",
+    "language": "zh_Hans"
+  },
+  "coverage": {
+    "max_items": 2000,
+    "max_chars": 120000,
+    "on_overflow": "error_and_split"
+  }
+}
